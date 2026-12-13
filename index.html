@@ -1,0 +1,578 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>وسام سويدان | Wissam Sweidan — Trading Mentor & Strategist</title>
+  <meta name="description" content="وسام سويدان - مدرب ومستشار تداول محترف في أسواق الفوركس والعملات الرقمية، متخصص في إدارة المخاطر وسيكولوجية التداول." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Ambient Magical Background -->
+  <div class="ambient-bg" aria-hidden="true">
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+    <div class="orb orb-3"></div>
+    <canvas id="hero-canvas"></canvas>
+  </div>
+
+  <!-- Navigation -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-container">
+      <a href="#hero" class="brand">
+        <span class="brand-name" data-i18n="brandName">وسام سويدان</span>
+      </a>
+
+      <nav class="nav-links" id="nav-links">
+        <a href="#about" data-i18n="navAbout">من أنا</a>
+        <a href="#services" data-i18n="navServices">الخدمات</a>
+        <a href="#bootcamp" data-i18n="navBootcamp">البوت كامب</a>
+        <a href="#tools" data-i18n="navTools">أدوات المتداول</a>
+        <a href="#faq" data-i18n="navFaq">الأسئلة الشائعة</a>
+        <a href="#contact" data-i18n="navContact">تواصل معي</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button id="lang-toggle" class="lang-btn" aria-label="Switch Language">
+          <span class="lang-icon">🌐</span>
+          <span id="lang-label">EN</span>
+        </button>
+        <button type="button" class="btn btn-primary btn-sm open-bootcamp-modal" data-i18n="navCta">انضم للبوت كامب</button>
+        <button class="menu-toggle" id="menu-toggle" aria-label="Toggle Menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section id="hero" class="hero section">
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <h1 class="hero-title" data-i18n="heroTitle">
+            ارتقِ بتداولك من العشوائية إلى <span class="text-gradient">الاحتراف المؤسسي</span>
+          </h1>
+          <p class="hero-subtitle" data-i18n="heroSubtitle">
+            مع وسام سويدان — مدرب ومستشار تداول في أسواق الفوركس والعملات الرقمية. نركز على سيكولوجية التداول، إدارة المخاطر الصارمة، وبناء استمرارية حقيقية في الأداء.
+          </p>
+          <div class="hero-cta">
+            <a href="#bootcamp" class="btn btn-primary btn-lg" data-i18n="heroBtnPrimary">اكتشف البوت كامب المكثف</a>
+            <a href="https://www.instagram.com/wissamsweidanofficial/?hl=ar" target="_blank" rel="noopener noreferrer" class="btn btn-glass btn-lg" data-i18n="heroBtnSecondary">
+              حساب إنستغرام الرسمي
+            </a>
+          </div>
+
+          <div class="hero-metrics">
+            <div class="metric-item">
+              <span class="metric-value" data-count="8">8+</span>
+              <span class="metric-label" data-i18n="metricYears">سنوات خبرة في الأسواق</span>
+            </div>
+            <div class="metric-divider"></div>
+            <div class="metric-item">
+              <span class="metric-value">Forex & Crypto</span>
+              <span class="metric-label" data-i18n="metricMarkets">تحليل وتداول يومي</span>
+            </div>
+            <div class="metric-divider"></div>
+            <div class="metric-item">
+              <span class="metric-value">100%</span>
+              <span class="metric-label" data-i18n="metricFocus">منهجية عملية وانضباط</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal">
+          <div class="bull-bear-3d-frame" id="bull-bear-frame">
+            <div class="bull-bear-glow"></div>
+            <img src="bull-bear-3d.jpg" alt="3D Bull vs Bear Trading" class="bull-bear-img" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <h2 class="section-title" data-i18n="aboutTitle">من هو وسام سويدان؟</h2>
+          <p class="section-desc" data-i18n="aboutSubtitle">
+            رؤية واضحة تجمع بين قراءة السوق الدقيقة وبناء عقلية المتداول المحترف القادر على الاستمرار في أصعب ظروف السوق.
+          </p>
+        </div>
+
+        <div class="about-grid">
+          <div class="glass-card about-card reveal">
+            <div class="card-icon">📈</div>
+            <h3 data-i18n="aboutCard1Title">تحليل أسواق الفوركس والكريبتو</h3>
+            <p data-i18n="aboutCard1Desc">
+              قراءة عميقة لحركة السيولة، البنية السعرية، والمناطق المؤسسية لتحديد فرص دخول عالية الدقة بعيداً عن الضجيج.
+            </p>
+          </div>
+          <div class="glass-card about-card reveal">
+            <div class="card-icon">🧠</div>
+            <h3 data-i18n="aboutCard2Title">سيكولوجية التداول</h3>
+            <p data-i18n="aboutCard2Desc">
+              التغلب على الخوف والطمع والانتقام من السوق عبر خطط تداول مكتوبة ومراجعة يومية للأداء النفسي.
+            </p>
+          </div>
+          <div class="glass-card about-card reveal">
+            <div class="card-icon">🛡️</div>
+            <h3 data-i18n="aboutCard3Title">إدارة رأس المال والمخاطر</h3>
+            <p data-i18n="aboutCard3Desc">
+              حماية الحساب هي الأولوية القصوى؛ حساب دقيق لحجم اللوت وتوزيع المخاطر لضمان الاستمرارية والنمو التراكمي.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Expertise / Pillars -->
+    <section id="expertise" class="section section-alt">
+      <div class="container">
+        <div class="section-header reveal">
+          <h2 class="section-title" data-i18n="expertiseTitle">منهجية العمل والتدريب</h2>
+          <p class="section-desc" data-i18n="expertiseSubtitle">
+            نحول المفاهيم المعقدة إلى خطوات عملية قابلة للتطبيق الفوري على الشارت.
+          </p>
+        </div>
+
+        <div class="pillars-grid">
+          <div class="pillar-item reveal">
+            <span class="pillar-num">01</span>
+            <h3 data-i18n="pillar1Title">بناء الخطة التداولية</h3>
+            <p data-i18n="pillar1Desc">تحديد أوقات التداول، الأزواج المناسبة، وشروط الدخول والخروج بوضوح تام قبل فتح أي صفقة.</p>
+          </div>
+          <div class="pillar-item reveal">
+            <span class="pillar-num">02</span>
+            <h3 data-i18n="pillar2Title">اجتياز حسابات التمويل</h3>
+            <p data-i18n="pillar2Desc">استراتيجيات مخصصة لإدارة التحديات والعمل مع شركات التمويل مثل The Trading Pit باحترافية.</p>
+          </div>
+          <div class="pillar-item reveal">
+            <span class="pillar-num">03</span>
+            <h3 data-i18n="pillar3Title">المتابعة والتقييم المستمر</h3>
+            <p data-i18n="pillar3Desc">توثيق الصفقات وتحليل الأخطاء المتكررة لتحويل نقاط الضعف إلى نقاط قوة حقيقية.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Bootcamp Section -->
+    <section id="bootcamp" class="section bootcamp-section">
+      <div class="container">
+        <div class="bootcamp-wrapper glass-card reveal">
+          <div class="bootcamp-info">
+            <h2 class="section-title" data-i18n="bootcampTitle">البوت كامب المكثف للتداول</h2>
+            <p class="bootcamp-lead" data-i18n="bootcampSubtitle">
+              برنامج تدريبي عملي متكامل يأخذك من الأساسيات إلى التطبيق الحي على الأسواق، مع تركيز مكثف على الانضباط وإدارة المخاطر.
+            </p>
+
+            <div class="bootcamp-tabs" role="tablist">
+              <button class="tab-btn active" data-tab="phase1" data-i18n="tab1">المرحلة 1: البنية والسيولة</button>
+              <button class="tab-btn" data-tab="phase2" data-i18n="tab2">المرحلة 2: إدارة المخاطر</button>
+              <button class="tab-btn" data-tab="phase3" data-i18n="tab3">المرحلة 3: التطبيق الحي</button>
+            </div>
+
+            <div class="tab-content active" id="phase1">
+              <ul class="bootcamp-list">
+                <li data-i18n="p1Item1">فهم حركة السعر الحقيقية ومناطق العرض والطلب المؤسسية.</li>
+                <li data-i18n="p1Item2">تحديد الاتجاه العام والفرص عالية الاحتمالية في الفوركس والكريبتو.</li>
+                <li data-i18n="p1Item3">تجنب مصائد السيولة والاختراقات الكاذبة.</li>
+              </ul>
+            </div>
+
+            <div class="tab-content" id="phase2">
+              <ul class="bootcamp-list">
+                <li data-i18n="p2Item1">حساب حجم العقد (Lot Size) بدقة لكل صفقة.</li>
+                <li data-i18n="p2Item2">قواعد حماية رأس المال وإدارة التراجع (Drawdown).</li>
+                <li data-i18n="p2Item3">تأهيل المتداول نفسياً للالتزام بالخطة دون تردد.</li>
+              </ul>
+            </div>
+
+            <div class="tab-content" id="phase3">
+              <ul class="bootcamp-list">
+                <li data-i18n="p3Item1">جلسات تحليل مباشر ومراجعة صفقات أسبوعية.</li>
+                <li data-i18n="p3Item2">بناء سجل تداول احترافي (Trading Journal).</li>
+                <li data-i18n="p3Item3">استراتيجية واضحة للتأهل وإدارة حسابات التمويل.</li>
+              </ul>
+            </div>
+
+            <div class="bootcamp-actions">
+              <button type="button" class="btn btn-primary btn-lg open-bootcamp-modal" data-i18n="bootcampCta">احجز مقعدك الآن</button>
+              <a href="https://www.instagram.com/wissamsweidanofficial/?hl=ar" target="_blank" rel="noopener noreferrer" class="btn btn-glass btn-lg" data-i18n="bootcampIg">استفسر عبر إنستغرام</a>
+            </div>
+          </div>
+
+          <div class="bootcamp-highlights">
+            <div class="highlight-box">
+              <span class="hl-num">6</span>
+              <div>
+                <h4 data-i18n="hl1Title">أسابيع تدريب مكثف</h4>
+                <p data-i18n="hl1Desc">3 جلسات لايف أسبوعياً عبر Zoom مع تطبيق مباشر على السوق.</p>
+              </div>
+            </div>
+            <div class="highlight-box">
+              <span class="hl-num">24/7</span>
+              <div>
+                <h4 data-i18n="hl2Title">مجموعة متابعة خاصة</h4>
+                <p data-i18n="hl2Desc">مراجعة يومية للشارت، تصحيح الصفقات، والإجابة على الاستفسارات.</p>
+              </div>
+            </div>
+            <div class="highlight-box">
+              <span class="hl-num">PDF</span>
+              <div>
+                <h4 data-i18n="hl3Title">ملفات وأدوات عملية</h4>
+                <p data-i18n="hl3Desc">قالب Trading Journal، جدول إدارة المخاطر، وقائمة فحص قبل الدخول.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Trader Tools Section -->
+    <section id="tools" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <h2 class="section-title" data-i18n="toolsTitle">حاسبة إدارة المخاطر السريعة</h2>
+          <p class="section-desc" data-i18n="toolsSubtitle">
+            أداة عملية لحساب حجم اللوت المناسب قبل دخول أي صفقة لحماية رأس مالك.
+          </p>
+        </div>
+
+        <div class="calculator-card glass-card reveal">
+          <div class="calc-inputs">
+            <div class="input-group">
+              <label for="account-balance" data-i18n="calcBalance">رأس المال ($)</label>
+              <input type="number" id="account-balance" value="10000" min="100" step="100" />
+            </div>
+            <div class="input-group">
+              <label for="risk-percent" data-i18n="calcRisk">نسبة المخاطرة (%)</label>
+              <input type="number" id="risk-percent" value="1" min="0.1" max="10" step="0.1" />
+            </div>
+            <div class="input-group">
+              <label for="stop-loss" data-i18n="calcSL">وقف الخسارة (Pips)</label>
+              <input type="number" id="stop-loss" value="25" min="1" step="1" />
+            </div>
+          </div>
+
+          <div class="calc-results">
+            <div class="result-box">
+              <span class="res-label" data-i18n="calcRiskAmount">المبلغ المعرض للمخاطرة</span>
+              <span class="res-value text-accent" id="res-risk-amount">$100.00</span>
+            </div>
+            <div class="result-box">
+              <span class="res-label" data-i18n="calcLotSize">حجم العقد المقترح (Standard Lot)</span>
+              <span class="res-value text-emerald" id="res-lot-size">0.40</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <h2 class="section-title" data-i18n="servicesTitle">خدمات التدريب والإرشاد</h2>
+          <p class="section-desc" data-i18n="servicesSubtitle">
+            برامج مصممة لمساعدتك على بناء نظام تداول مستدام والوصول إلى نتائج احترافية.
+          </p>
+        </div>
+
+        <div class="about-grid">
+          <div class="glass-card about-card reveal">
+            <div class="card-icon">🎯</div>
+            <h3 data-i18n="srv1Title">تدريب شخصي (1-on-1)</h3>
+            <p data-i18n="srv1Desc">
+              جلسات فردية مخصصة لمراجعة أسلوبك في التداول، تصحيح الأخطاء، وبناء خطة تناسب وقتك ورأس مالك.
+            </p>
+          </div>
+          <div class="glass-card about-card reveal">
+            <div class="card-icon">🏛️</div>
+            <h3 data-i18n="srv2Title">تأهيل حسابات التمويل</h3>
+            <p data-i18n="srv2Desc">
+              توجيه عملي لاجتياز تحديات شركات التمويل مثل The Trading Pit وإدارة الحسابات الممولة بأمان.
+            </p>
+          </div>
+          <div class="glass-card about-card reveal">
+            <div class="card-icon">📊</div>
+            <h3 data-i18n="srv3Title">تحليلات السوق اليومية</h3>
+            <p data-i18n="srv3Desc">
+              متابعة مستمرة لأهم فرص الفوركس والعملات الرقمية مع تحديد مناطق السيولة والسيناريوهات المحتملة.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Market Outlook Section -->
+    <section id="outlook" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <h2 class="section-title" data-i18n="outlookTitle">نظرة السوق الأسبوعية</h2>
+          <p class="section-desc" data-i18n="outlookSubtitle">
+            متابعة لأهم الأصول المالية ومناطق السيولة الرئيسية التي نراقبها هذا الأسبوع.
+          </p>
+        </div>
+
+        <div class="about-grid">
+          <div class="glass-card outlook-card reveal">
+            <div class="outlook-head">
+              <h3>XAUUSD</h3>
+              <span class="text-emerald" data-i18n="outlookBullish">اتجاه صاعد</span>
+            </div>
+            <p data-i18n="outlookGoldDesc">مراقبة مناطق الطلب المؤسسية عند التصحيح قبل استهداف قمم السيولة الجديدة.</p>
+          </div>
+          <div class="glass-card outlook-card reveal">
+            <div class="outlook-head">
+              <h3>BTCUSD</h3>
+              <span class="text-accent" data-i18n="outlookRange">تجميع سيولة</span>
+            </div>
+            <p data-i18n="outlookBtcDesc">انتظار كسر واضح لبنية السوق على فريم 4 ساعات لتأكيد الاتجاه القادم.</p>
+          </div>
+          <div class="glass-card outlook-card reveal">
+            <div class="outlook-head">
+              <h3>EURUSD</h3>
+              <span class="text-emerald" data-i18n="outlookWatch">مراقبة</span>
+            </div>
+            <p data-i18n="outlookEurDesc">التركيز على جلسة لندن ونيويورك لاصطياد اختراقات السيولة الكاذبة.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Partners Swiper Section -->
+    <section id="partners" class="section section-alt">
+      <div class="container">
+        <div class="section-header reveal">
+          <h2 class="section-title" data-i18n="partnerTitle">شركاء التمويل والتنفيذ</h2>
+          <p class="section-desc" data-i18n="partnerDesc">
+            نعمل مع أبرز منصات التداول وشركات التمويل الموثوقة لدعم المتداولين المنضبطين.
+          </p>
+        </div>
+
+        <div class="partners-swiper reveal">
+          <button class="swiper-nav prev" id="partner-prev" aria-label="Previous">&#10094;</button>
+          <div class="swiper-viewport" id="partner-viewport">
+            <div class="swiper-track" id="partner-track">
+              <div class="partner-slide">
+                <span class="partner-logo">The Trading Pit</span>
+                <span class="partner-role" data-i18n="pRole1">شريك تمويل رسمي</span>
+              </div>
+              <div class="partner-slide">
+                <span class="partner-logo">TradingView</span>
+                <span class="partner-role" data-i18n="pRole2">تحليل الشارت والسيولة</span>
+              </div>
+              <div class="partner-slide">
+                <span class="partner-logo">MetaTrader 5</span>
+                <span class="partner-role" data-i18n="pRole3">منصة تنفيذ الصفقات</span>
+              </div>
+              <div class="partner-slide">
+                <span class="partner-logo">Binance</span>
+                <span class="partner-role" data-i18n="pRole4">أسواق العملات الرقمية</span>
+              </div>
+              <div class="partner-slide">
+                <span class="partner-logo">Bybit</span>
+                <span class="partner-role" data-i18n="pRole5">تداول العقود والسبوت</span>
+              </div>
+              <!-- Duplicate set for seamless infinite loop -->
+              <div class="partner-slide" aria-hidden="true">
+                <span class="partner-logo">The Trading Pit</span>
+                <span class="partner-role" data-i18n="pRole1">شريك تمويل رسمي</span>
+              </div>
+              <div class="partner-slide" aria-hidden="true">
+                <span class="partner-logo">TradingView</span>
+                <span class="partner-role" data-i18n="pRole2">تحليل الشارت والسيولة</span>
+              </div>
+              <div class="partner-slide" aria-hidden="true">
+                <span class="partner-logo">MetaTrader 5</span>
+                <span class="partner-role" data-i18n="pRole3">منصة تنفيذ الصفقات</span>
+              </div>
+              <div class="partner-slide" aria-hidden="true">
+                <span class="partner-logo">Binance</span>
+                <span class="partner-role" data-i18n="pRole4">أسواق العملات الرقمية</span>
+              </div>
+              <div class="partner-slide" aria-hidden="true">
+                <span class="partner-logo">Bybit</span>
+                <span class="partner-role" data-i18n="pRole5">تداول العقود والسبوت</span>
+              </div>
+            </div>
+          </div>
+          <button class="swiper-nav next" id="partner-next" aria-label="Next">&#10095;</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <h2 class="section-title" data-i18n="testiTitle">نتائج وآراء المتدربين</h2>
+          <p class="section-desc" data-i18n="testiSubtitle">
+            تجارب حقيقية لمتداولين التزموا بالخطة وإدارة المخاطر.
+          </p>
+        </div>
+
+        <div class="about-grid">
+          <div class="glass-card testi-card reveal">
+            <p class="testi-quote" data-i18n="testi1Quote">"البوت كامب غيّر نظرتي للسوق بالكامل؛ انتقلت من التداول العشوائي إلى الالتزام بخطة واضحة واجتزت تحدي التمويل."</p>
+            <span class="testi-author" data-i18n="testi1Author">أحمد م. — متداول فوركس</span>
+          </div>
+          <div class="glass-card testi-card reveal">
+            <p class="testi-quote" data-i18n="testi2Quote">"أهم ما تعلمته مع وسام هو سيكولوجية التداول وحماية رأس المال. الآن أعرف متى أتداول ومتى أبتعد عن الشارت."</p>
+            <span class="testi-author" data-i18n="testi2Author">سارة ك. — متداولة عملات رقمية</span>
+          </div>
+          <div class="glass-card testi-card reveal">
+            <p class="testi-quote" data-i18n="testi3Quote">"المتابعة اليومية ومراجعة الصفقات في المجموعة اختصرت عليّ شهوراً من الأخطاء المتكررة."</p>
+            <span class="testi-author" data-i18n="testi3Author">خالد ر. — حساب ممول</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Booking Section -->
+    <section id="booking" class="section section-alt">
+      <div class="container">
+        <div class="section-header reveal">
+          <h2 class="section-title" data-i18n="bookingTitle">احجز مقعدك أو استشارتك</h2>
+          <p class="section-desc" data-i18n="bookingSubtitle">
+            املأ البيانات التالية وسنتواصل معك لتحديد الموعد المناسب.
+          </p>
+        </div>
+
+        <form id="booking-form" class="booking-form glass-card reveal">
+          <div class="booking-grid">
+            <div class="input-group">
+              <label for="bk-name" data-i18n="bkName">الاسم الكامل</label>
+              <input type="text" id="bk-name" required />
+            </div>
+            <div class="input-group">
+              <label for="bk-contact" data-i18n="bkContact">حساب إنستغرام أو رقم الواتساب</label>
+              <input type="text" id="bk-contact" required />
+            </div>
+          </div>
+          <div class="input-group">
+            <label for="bk-goal" data-i18n="bkGoal">الهدف التدريبي</label>
+            <select id="bk-goal">
+              <option value="bootcamp" data-i18n="bkOpt1">الانضمام للبوت كامب المكثف</option>
+              <option value="coaching" data-i18n="bkOpt2">تدريب شخصي (1-on-1)</option>
+              <option value="propfirm" data-i18n="bkOpt3">تأهيل حسابات التمويل</option>
+            </select>
+          </div>
+          <button type="submit" class="btn btn-primary btn-lg" data-i18n="bkSubmit">إرسال الطلب</button>
+          <p id="booking-status" class="booking-status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section id="faq" class="section section-alt">
+      <div class="container">
+        <div class="section-header reveal">
+          <h2 class="section-title" data-i18n="faqTitle">الأسئلة الشائعة</h2>
+          <p class="section-desc" data-i18n="faqSubtitle">
+            إجابات واضحة على أكثر الأسئلة تكراراً حول البوت كامب ومنهجية التداول.
+          </p>
+        </div>
+
+        <div class="faq-list reveal">
+          <div class="faq-item">
+            <button class="faq-question" type="button">
+              <span data-i18n="faq1Q">هل البوت كامب مناسب للمبتدئين؟</span>
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer">
+              <p data-i18n="faq1A">نعم، يبدأ البوت كامب من تأسيس الفهم الصحيح لحركة السعر والسيولة ثم يتدرج بك حتى التطبيق العملي وإدارة المخاطر.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question" type="button">
+              <span data-i18n="faq2Q">ما هي الأسواق التي يغطيها التدريب؟</span>
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer">
+              <p data-i18n="faq2A">نركز بشكل أساسي على سوق الفوركس (العملات والذهب) وسوق العملات الرقمية (Crypto) باستخدام نفس المبادئ المؤسسية.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question" type="button">
+              <span data-i18n="faq3Q">كيف يمكنني التسجيل أو الاستفسار؟</span>
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer">
+              <p data-i18n="faq3A">يمكنك التواصل مباشرة عبر حساب إنستغرام الرسمي @wissamsweidanofficial للحصول على تفاصيل الدفعة القادمة.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section section-alt">
+      <div class="container">
+        <div class="contact-card glass-card reveal">
+          <h2 class="section-title" data-i18n="contactTitle">ابدأ رحلتك الاحترافية اليوم</h2>
+          <p class="section-desc" data-i18n="contactSubtitle">
+            تواصل مع وسام سويدان مباشرة عبر إنستغرام أو أرسل استفسارك حول البوت كامب والتدريب الشخصي.
+          </p>
+          <div class="contact-links">
+            <a href="https://www.instagram.com/wissamsweidanofficial/?hl=ar" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-lg" data-i18n="contactIg">
+              تواصل عبر إنستغرام (@wissamsweidanofficial)
+            </a>
+            <a href="https://wissamsweidan.com" target="_blank" rel="noopener noreferrer" class="btn btn-glass btn-lg" data-i18n="contactWeb">
+              الموقع الرسمي (wissamsweidan.com)
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-content">
+      <p data-i18n="footerCopy">© 2026 وسام سويدان. جميع الحقوق محفوظة.</p>
+      <p class="footer-note" data-i18n="footerNote">التداول ينطوي على مخاطر عالية، المحتوى لأغراض تعليمية وتدريبية.</p>
+    </div>
+  </footer>
+
+  <button id="scroll-top-btn" class="scroll-top-btn" aria-label="Back to top" title="To Top">&#8593;</button>
+
+  <!-- Bootcamp Booking Modal -->
+  <div id="bootcamp-modal" class="modal-overlay" aria-hidden="true">
+    <div class="modal-box glass-card" role="dialog" aria-modal="true">
+      <button type="button" class="modal-close" id="modal-close" aria-label="Close">&times;</button>
+      <h3 class="modal-title" data-i18n="modalTitle">حجز مقعد في البوت كامب المكثف</h3>
+      <p class="modal-subtitle" data-i18n="modalSubtitle">سجل بياناتك وسنتواصل معك لتأكيد مقعدك في الدفعة القادمة.</p>
+      <form id="modal-booking-form" class="modal-form">
+        <div class="input-group">
+          <label for="m-name" data-i18n="bkName">الاسم الكامل</label>
+          <input type="text" id="m-name" required />
+        </div>
+        <div class="input-group">
+          <label for="m-contact" data-i18n="bkContact">حساب إنستغرام أو رقم الواتساب</label>
+          <input type="text" id="m-contact" required />
+        </div>
+        <div class="input-group">
+          <label for="m-level" data-i18n="modalLevel">مستوى الخبرة</label>
+          <select id="m-level">
+            <option value="beginner" data-i18n="mOpt1">مبتدئ</option>
+            <option value="intermediate" data-i18n="mOpt2">متوسط</option>
+            <option value="advanced" data-i18n="mOpt3">متقدم / حساب تمويل</option>
+          </select>
+        </div>
+        <button type="submit" class="btn btn-primary btn-lg" data-i18n="modalSubmit">تأكيد الحجز</button>
+        <p id="modal-status" class="booking-status" aria-live="polite"></p>
+      </form>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
